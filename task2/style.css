@@ -1,0 +1,751 @@
+@font-face {
+    font-family: "DM Serif Display";
+    src: url("../assets/DMSerifDisplay.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Source Sans Pro";
+    src: url("../assets/SourceSansPro.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: Roboto;
+    src: url("../assets/Roboto.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: Roboto;
+    src: url("../assets/RobotoBold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+}
+@font-face {
+    font-family: Merriweather;
+    src: url("../assets/Merriweather.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+}
+
+:root {
+    color: #1b1f2b;
+    background: #f9f7f4;
+    font-family: "Source Sans Pro", sans-serif;
+    font-synthesis: none;
+    line-height: 1.5;
+}
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    min-width: 320px;
+    margin: 0;
+    background: #f9f7f4;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+img {
+    display: block;
+    max-width: 100%;
+}
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+h1,
+h2 {
+    color: #28514f;
+    font-family: "DM Serif Display", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.16;
+}
+.page-width {
+    width: min(940px, calc(100% - 48px));
+    margin-right: auto;
+    margin-left: auto;
+}
+.site-header {
+    height: 100px;
+}
+.header-inner {
+    width: min(1200px, calc(100% - 48px));
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+.brand img {
+    width: 153px;
+    height: 35px;
+    object-fit: contain;
+}
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #65727b;
+    font-family: Roboto, sans-serif;
+    font-size: 16px;
+    white-space: nowrap;
+}
+.main-nav a {
+    padding: 8px 18px;
+    border-radius: 40px;
+}
+.main-nav a:hover,
+.main-nav .active {
+    color: #28514f;
+    background: #65727b33;
+}
+.hero {
+    padding-top: 120px;
+    text-align: center;
+}
+.hero-copy {
+    width: min(660px, calc(100% - 40px));
+    margin: 0 auto;
+}
+.hero h1 {
+    margin-bottom: 30px;
+    font-size: 48px;
+}
+.hero-copy p,
+.section-heading > p {
+    color: #65727b;
+    font-size: 21px;
+    line-height: 1.5;
+}
+.hero-copy p {
+    margin-bottom: 0;
+}
+.store-links {
+    margin-top: 46px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+.store-button {
+    min-width: 156px;
+    height: 56px;
+    padding: 0 24px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1;
+    white-space: nowrap;
+}
+.store-button img {
+    width: 22px;
+    height: 24px;
+    object-fit: contain;
+}
+.app-store {
+    background: #28514f;
+}
+.play-store {
+    background: #aeb4b6;
+}
+.store-button:hover,
+.light-button:hover,
+.signup-form button:hover {
+    filter: brightness(0.94);
+}
+.play-store-wrap {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.waitlist-link {
+    margin-top: 1px;
+    color: #65727b;
+    font-size: 14px;
+}
+.waitlist-link:hover,
+.privacy-note a:hover,
+.footer-details a:hover {
+    text-decoration: underline;
+}
+.hero-phone {
+    width: min(721px, 100%);
+    height: auto;
+    margin: 95px auto 0;
+}
+.section-divider {
+    width: 157px;
+    height: 3px;
+    margin: 120px auto 174px;
+    border-radius: 40px;
+    background: #1b1f2b1f;
+}
+.section-heading {
+    max-width: 680px;
+    margin: 0 auto;
+    text-align: center;
+}
+.section-heading h2 {
+    margin-bottom: 30px;
+    font-size: 48px;
+}
+.section-heading > p {
+    margin-bottom: 0;
+}
+.feature-grid {
+    margin-top: 100px;
+    display: grid;
+    align-items: start;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
+    row-gap: 10px;
+}
+.feature-card {
+    min-width: 0;
+    min-height: 768px;
+    padding: 50px;
+    border-radius: 20px;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+}
+.feature-card h3 {
+    margin: 0 0 22px;
+    font-family: Roboto, sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.18;
+}
+.feature-card p {
+    margin: 0;
+    font-family: Roboto, sans-serif;
+    font-size: 17px;
+    line-height: 1.42;
+}
+.feature-mark {
+    width: 25px;
+    height: 25px;
+    margin-bottom: 20px;
+    object-fit: contain;
+}
+.feature-art {
+    width: 100%;
+    height: auto;
+    margin-bottom: 32px;
+    object-fit: contain;
+}
+.plan-card {
+    min-height: 768px;
+    margin-top: 120px;
+    background: #dae1f4;
+}
+.plan-card .feature-art,
+.action-card .feature-art {
+    order: 1;
+}
+.plan-card .feature-mark,
+.action-card .feature-mark {
+    order: 2;
+}
+.plan-card h3,
+.action-card h3 {
+    order: 3;
+}
+.plan-card p,
+.action-card p {
+    order: 4;
+}
+.share-card {
+    min-height: 886px;
+    background: #d0e6f3;
+}
+.share-card .feature-art {
+    margin-top: auto;
+    margin-bottom: 0;
+}
+.action-card {
+    min-height: 832px;
+    background: #e0f0e6;
+}
+.risks-card {
+    min-height: 771px;
+    background: #f4f0e9;
+}
+.risks-card .feature-art {
+    margin-top: auto;
+    margin-bottom: 0;
+}
+.feature-divider {
+    margin-top: 160px;
+    margin-bottom: 160px;
+}
+.testimonial-heading h2 {
+    margin-bottom: 20px;
+    font-size: 47px;
+}
+.testimonial-heading > p {
+    font-size: 20px;
+}
+.testimonial-grid {
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+.testimonial {
+    min-height: 230px;
+    padding: 30px;
+    border: 1px solid #0000001a;
+    border-radius: 20px;
+    background: #ffffff;
+}
+.quote {
+    min-height: 62px;
+    margin-bottom: 14px;
+    font-family: Merriweather, Georgia, serif;
+    font-size: 13px;
+    line-height: 1.55;
+}
+.stars {
+    width: 132px;
+    height: 23px;
+    margin-bottom: 18px;
+    object-fit: contain;
+    object-position: left center;
+}
+.reviewer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.reviewer > img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+.reviewer p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.2;
+}
+.reviewer span {
+    color: #65727b;
+    font-size: 14px;
+}
+.slider-mark {
+    width: 25px;
+    height: 14px;
+    margin: 24px auto 0;
+    border-radius: 30px;
+    background: #008c6e;
+}
+.mission {
+    min-height: 668px;
+    margin-top: 190px;
+    padding: 260px 24px 70px;
+    position: relative;
+    color: #ffffff;
+    background: #28514f;
+    text-align: center;
+}
+.mission-bell {
+    width: 173px;
+    height: 196px;
+    position: absolute;
+    top: -69px;
+    left: 50%;
+    object-fit: contain;
+    transform: translateX(-50%);
+}
+.mission-copy {
+    max-width: 620px;
+    margin: 0 auto;
+}
+.mission h2 {
+    margin-bottom: 34px;
+    color: #ffffff;
+    font-size: 48px;
+}
+.mission p {
+    margin-bottom: 8px;
+    font-size: 21px;
+}
+.light-button {
+    min-width: 204px;
+    min-height: 55px;
+    margin-top: 38px;
+    padding: 15px 25px;
+    border-radius: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #28514f;
+    background: #ffffff;
+    font-size: 16px;
+}
+.landscape {
+    overflow: hidden;
+    background: #28514f;
+}
+.landscape img {
+    width: 100%;
+    height: auto;
+}
+.download {
+    min-height: 348px;
+    margin-top: 50px;
+    padding: 0 50px;
+    position: relative;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    background: #f8e6be;
+}
+.download-copy {
+    position: relative;
+    z-index: 1;
+}
+.download h2 {
+    max-width: 390px;
+    margin: 0 0 34px;
+    color: #333333;
+    font-size: 40px;
+}
+.download-links {
+    margin: 0;
+    justify-content: flex-start;
+    gap: 10px;
+}
+.download-links .store-button {
+    min-width: 156px;
+    padding: 0 16px;
+}
+.download-art {
+    width: 100%;
+    height: 348px;
+    object-fit: contain;
+    object-position: center bottom;
+}
+.signup {
+    width: min(620px, calc(100% - 40px));
+    margin: 200px auto 0;
+    text-align: center;
+}
+.signup h2 {
+    margin-bottom: 26px;
+    font-size: 47px;
+}
+.signup-copy {
+    margin-bottom: 34px;
+    color: #65727b;
+    font-size: 21px;
+    line-height: 1.5;
+}
+.signup-form {
+    width: min(400px, 100%);
+    min-height: 60px;
+    margin: 0 auto;
+    display: flex;
+    border-radius: 40px;
+    background: #ffffff;
+    box-shadow: 0 4px 0 #a7a7a729;
+}
+.signup-form input {
+    min-width: 0;
+    padding: 0 20px 0 30px;
+    border: 0;
+    border-radius: 40px 0 0 40px;
+    flex: 1;
+    color: #28514f;
+    background: #ffffff;
+    font: inherit;
+    font-size: 18px;
+}
+.signup-form input::placeholder {
+    color: #28514f80;
+}
+.signup-form button {
+    min-width: 118px;
+    padding: 0 18px;
+    border: 0;
+    border-radius: 0 40px 40px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #ffffff;
+    background: #28514f;
+    cursor: pointer;
+    font: inherit;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+.signup-form button img {
+    width: 17px;
+    height: 17px;
+}
+.privacy-note {
+    margin: 10px 0 0;
+    color: #65727b;
+    font-size: 14px;
+}
+.signup-message {
+    min-height: 0;
+    margin: 0;
+    color: #28514f;
+}
+.visually-hidden {
+    width: 1px;
+    height: 1px;
+    position: absolute;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    clip-path: inset(50%);
+}
+.site-footer {
+    min-height: 192px;
+    margin-top: 198px;
+    padding: 45px 0 35px;
+    border-top: 2px solid #a59b8633;
+}
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr auto;
+    align-items: center;
+    gap: 28px;
+}
+.footer-branding > p {
+    margin: 6px 0 10px;
+    color: #65727b;
+    font-family: Roboto, sans-serif;
+    font-size: 13px;
+}
+.footer-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 34px;
+    color: #28514f;
+    font-size: 13px;
+}
+.footer-details details {
+    max-width: 80px;
+}
+.footer-details summary {
+    list-style: none;
+    cursor: pointer;
+    text-decoration: underline;
+}
+.footer-details details p {
+    max-width: 230px;
+    margin: 6px 0;
+    padding: 10px;
+    border: 1px solid #a59b8666;
+    border-radius: 4px;
+    background: #f9f7f4;
+    font-size: 13px;
+}
+.footer-details details[open] {
+    max-width: none;
+    flex-basis: 100%;
+}
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    color: #65727b;
+    font-size: 19px;
+}
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+.social-links img {
+    width: 20px;
+    height: 22px;
+    object-fit: contain;
+}
+@media (max-width: 900px) {
+    .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+    }
+    .site-header {
+        height: auto;
+        min-height: 100px;
+        padding: 16px 0;
+    }
+    .main-nav {
+        width: 100%;
+        gap: 4px;
+        overflow-x: auto;
+    }
+    .main-nav a {
+        padding: 7px 10px;
+        font-size: 14px;
+    }
+    .feature-card {
+        padding: 34px;
+    }
+    .feature-card h3 {
+        font-size: 32px;
+    }
+    .testimonial-grid {
+        gap: 12px;
+    }
+    .testimonial {
+        padding: 22px;
+    }
+    .download {
+        padding: 0 30px;
+    }
+    .download-links {
+        flex-wrap: wrap;
+    }
+}
+@media (max-width: 700px) {
+    .hero {
+        padding-top: 74px;
+    }
+    .hero h1,
+    .section-heading h2,
+    .mission h2 {
+        font-size: 36px;
+    }
+    .hero-copy p,
+    .section-heading > p,
+    .mission p,
+    .signup-copy {
+        font-size: 18px;
+    }
+    .hero-phone {
+        margin-top: 65px;
+    }
+    .section-divider {
+        margin-top: 70px;
+        margin-bottom: 90px;
+    }
+    .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 64px;
+    }
+    .plan-card {
+        margin-top: 0;
+    }
+    .feature-card,
+    .plan-card,
+    .share-card,
+    .action-card,
+    .risks-card {
+        min-height: 0;
+        padding: 30px;
+    }
+    .feature-card h3 {
+        font-size: 30px;
+    }
+    .feature-art {
+        max-width: 420px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+    .share-card .feature-art,
+    .risks-card .feature-art {
+        margin-top: 28px;
+    }
+    .feature-divider {
+        margin-top: 90px;
+        margin-bottom: 90px;
+    }
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+        margin-top: 48px;
+    }
+    .testimonial {
+        min-height: 210px;
+    }
+    .mission {
+        min-height: 600px;
+        margin-top: 130px;
+        padding: 210px 24px 60px;
+    }
+    .mission-bell {
+        width: 140px;
+        height: 160px;
+        top: -55px;
+    }
+    .landscape img {
+        width: 160%;
+        max-width: none;
+        margin-left: -30%;
+    }
+    .download {
+        min-height: 0;
+        padding: 38px 28px 0;
+        grid-template-columns: 1fr;
+    }
+    .download h2 {
+        font-size: 34px;
+    }
+    .download-links {
+        gap: 8px;
+    }
+    .download-links .store-button {
+        min-width: 145px;
+    }
+    .download-art {
+        height: auto;
+        max-height: 310px;
+        margin: 22px auto 0;
+    }
+    .signup {
+        margin-top: 120px;
+    }
+    .signup h2 {
+        font-size: 36px;
+    }
+    .signup-form {
+        min-height: 54px;
+    }
+    .signup-form button {
+        min-width: 105px;
+        padding: 0 12px;
+    }
+    .site-footer {
+        margin-top: 100px;
+    }
+    .footer-main {
+        grid-template-columns: 1fr auto;
+        gap: 24px 14px;
+    }
+    .footer-branding {
+        grid-column: 1 / -1;
+    }
+    .footer-nav {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 14px;
+        font-size: 16px;
+    }
+    .social-links {
+        gap: 16px;
+    }
+}

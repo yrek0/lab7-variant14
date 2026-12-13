@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Кадр — фотоклуб о пейзажах</title>
+    <meta name="description" content="Фотоклуб Кадр: прогулки, встречи и пейзажная фотография в хорошей компании.">
+    <meta name="keywords" content="фотоклуб, пейзажная фотография, фотопрогулка, Кадр">
+    <link rel="icon" href="../assets/favicon.ico">
+    <link rel="stylesheet" href="../assets/fontawesome.min.css">
+    <link rel="stylesheet" href="../assets/solid.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="top">
+        <a class="brand" href="#top"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>Кадр</span></a>
+        <nav class="main-nav" aria-label="Главная навигация">
+            <a href="#about">О клубе</a>
+            <a href="#gallery">Фотографии</a>
+            <a href="#contact">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="slider" aria-label="Пейзажи клуба">
+            <img class="slide-image" src="../assets/slide1.jpg" alt="Горное озеро">
+            <button class="slide-arrow previous" type="button" aria-label="Предыдущий кадр"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+            <button class="slide-arrow next" type="button" aria-label="Следующий кадр"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+        </section>
+
+        <section class="about content-width" id="about">
+            <img src="../assets/about.jpg" alt="Фотокамера">
+            <div class="about-copy">
+                <h1>Ловим свет и настроение</h1>
+                <p>«Кадр» — фотоклуб для тех, кто любит замечать красоту в привычных местах. Вместе мы выбираемся за город, учимся видеть выразительный свет и делимся историями за каждым снимком.</p>
+                <details>
+                    <summary>Читать дальше</summary>
+                    <p>Наши встречи подходят и начинающим фотографам, и тем, кто давно снимает. Берите любую камеру, удобную обувь и любопытство к окружающему миру.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="gallery content-width" id="gallery" aria-label="Фотографии участников">
+            <img src="../assets/slide1.jpg" alt="Горное озеро">
+            <img src="../assets/slide2.jpg" alt="Горные вершины">
+            <img src="../assets/slide3.jpg" alt="Лес">
+            <img src="../assets/about.jpg" alt="Фотокамера">
+        </section>
+
+        <section class="contact content-width" id="contact">
+            <h2>Присоединяйтесь к прогулке</h2>
+            <form class="contact-form">
+                <label for="name">Имя</label>
+                <input id="name" name="name" type="text" placeholder="Как к вам обращаться?" required>
+                <label for="email">Электронная почта</label>
+                <input id="email" name="email" type="email" placeholder="name@example.com" required>
+                <button type="submit">Записаться</button>
+                <p class="form-message" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-links">
+            <a href="mailto:hello@example.com" aria-label="Написать по электронной почте"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+            <a href="#contact" aria-label="Контактная форма"><i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+            <a href="#gallery" aria-label="Перейти к фотографиям"><i class="fa-solid fa-camera" aria-hidden="true"></i></a>
+            <a href="#contact" aria-label="Адрес клуба"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></a>
+        </div>
+        <p>&#169; 2026 Фотоклуб «Кадр»</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
